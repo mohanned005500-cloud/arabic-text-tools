@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-text-tools"
+version = "0.1.0"
+description = "Small, dependency-free utilities for normalizing, searching, and analyzing Arabic text."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "مهند صالح" }]
+keywords = ["arabic", "nlp", "text-processing", "normalization", "search"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Arabic",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://github.com/mohanned005500-cloud/arabic-text-tools"
+Issues = "https://github.com/mohanned005500-cloud/arabic-text-tools/issues"
+
+[tool.setuptools]
+packages = ["arabic_text_tools"]
